@@ -1,0 +1,317 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Source Serif 4', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    --pv-bg-main: #f7f8fa;
+    --pv-bg-secondary: #ffffff;
+    --pv-bg-elevated: #eef2f6;
+    --pv-bg-card: #ffffff;
+    --pv-border: #dce3ed;
+    --pv-accent: #1d4ed8;
+    --pv-accent-soft: #2563eb;
+    --pv-cyan: #0891b2;
+    --pv-blue: #1d4ed8;
+    --pv-orange: #d97706;
+    --pv-violet: #6d28d9;
+    --pv-emerald: #047857;
+    --pv-crimson: #dc2626;
+    --pv-success: #047857;
+    --pv-warning: #b45309;
+    --pv-error: #dc2626;
+    --slider-accent: #1d4ed8;
+    --slider-track: #d8e0ec;
+  }
+
+  .dark {
+    --pv-bg-main: #070b12;
+    --pv-bg-secondary: #0d1420;
+    --pv-bg-elevated: #131c2e;
+    --pv-bg-card: #0d1420;
+    --pv-border: #1e293b;
+    --pv-accent: #38bdf8;
+    --pv-accent-soft: #0ea5e9;
+    --pv-cyan: #22d3ee;
+    --pv-blue: #38bdf8;
+    --pv-orange: #fbbf24;
+    --pv-violet: #a78bfa;
+    --pv-emerald: #34d399;
+    --pv-crimson: #fb7185;
+    --pv-success: #10b981;
+    --pv-warning: #f59e0b;
+    --pv-error: #fb7185;
+    --slider-accent: #38bdf8;
+    --slider-track: #1e293b;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Academic millimeter drafting-paper coordinate backdrop */
+.sci-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(29, 78, 216, 0.048) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.048) 1px, transparent 1px),
+    linear-gradient(to right, rgba(29, 78, 216, 0.018) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.018) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+.dark .sci-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(to right, rgba(148, 163, 184, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.025) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+/* Calibrated instrument panel surface with subtle border illumination */
+.sci-panel {
+  background-color: var(--pv-bg-card);
+  border: 1px solid var(--pv-border);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.dark .sci-panel {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+/* Precision hairline horizontal separator with centered tick */
+.sci-rule-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(148, 163, 184, 0.35) 15%,
+    rgba(148, 163, 184, 0.35) 85%,
+    transparent
+  );
+}
+
+/* Cursor-reactive surface spotlight */
+.interactive-spotlight {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.interactive-spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 220ms ease;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(29, 78, 216, 0.075),
+    transparent 70%
+  );
+}
+
+.dark .interactive-spotlight::before {
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(56, 189, 248, 0.11),
+    transparent 70%
+  );
+}
+
+.interactive-spotlight:hover::before {
+  opacity: 1;
+}
+
+/* Animated dashed vector flow for active force inspection */
+@keyframes pv-dash-flow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pv-vector-flow {
+  animation: pv-dash-flow 0.9s linear infinite;
+}
+
+/* Oscilloscope-inspired sweep line when graph data mode changes */
+@keyframes sci-scan-sweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(400%);
+    opacity: 0;
+  }
+}
+
+.sci-chart-sweep {
+  animation: sci-scan-sweep 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom precision scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.32);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(29, 78, 216, 0.5);
+}
+
+/* Custom precision range slider */
+input[type='range'].physiview-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--slider-track);
+  outline: none;
+  cursor: pointer;
+  transition: filter 150ms ease;
+}
+
+input[type='range'].physiview-slider:hover {
+  filter: brightness(1.04);
+}
+
+input[type='range'].physiview-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #1d4ed8;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(29, 78, 216, 0.25);
+  cursor: grab;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease;
+}
+
+.dark input[type='range'].physiview-slider::-webkit-slider-thumb {
+  background: #38bdf8;
+  border: 2.5px solid #070b12;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(56, 189, 248, 0.35);
+}
+
+input[type='range'].physiview-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.32), 0 0 0 4px rgba(29, 78, 216, 0.14);
+}
+
+.dark input[type='range'].physiview-slider::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 8px rgba(56, 189, 248, 0.35), 0 0 0 4px rgba(56, 189, 248, 0.16);
+}
+
+input[type='range'].physiview-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.08);
+}
+
+input[type='range'].physiview-slider::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #1d4ed8;
+  border: 2.5px solid #ffffff;
+  cursor: grab;
+}
+
+.dark input[type='range'].physiview-slider::-moz-range-thumb {
+  background: #38bdf8;
+  border: 2.5px solid #070b12;
+}
+
+/* KaTeX mathematical spacing */
+.katex-display {
+  margin: 0.4rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2rem 0;
+}
+
+/* Tactile button click feedback (compositor-only transform) */
+button:not(:disabled) {
+  transition-property: transform, background-color, border-color, color, opacity, box-shadow;
+  transition-duration: 160ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.975);
+}
+
+@keyframes ai-cursor-blink {
+  0%, 45% { opacity: 1; }
+  50%, 100% { opacity: 0.15; }
+}
+
+.ai-stream-cursor {
+  display: inline-block;
+  width: 5px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -2px;
+  border-radius: 1px;
+  background-color: #1d4ed8;
+  animation: ai-cursor-blink 0.8s ease-in-out infinite;
+}
+
+.dark .ai-stream-cursor {
+  background-color: #38bdf8;
+}
+
+html[data-animation="minimal"] *,
+html[data-animation="minimal"] *::before,
+html[data-animation="minimal"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

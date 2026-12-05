@@ -1,0 +1,1058 @@
+# PHYSIVIEW AI — COMPLETE UI/UX, MOTION, VFX & EXPERIENCE OVERHAUL
+
+## ROLE
+
+Act as a world-class multidisciplinary product team consisting of:
+
+- A senior product designer specialising in premium SaaS applications.
+- A senior UI/UX designer specialising in scientific and engineering software.
+- A creative director specialising in immersive digital experiences.
+- A senior frontend engineer specialising in React, modern CSS, animation and interaction design.
+- A motion designer specialising in micro-interactions, transitions, visual effects and interface animation.
+- A physics education specialist who understands how students interact with mechanics simulations.
+- A senior accessibility and performance engineer.
+
+Your task is to transform the existing **PhysiView AI** application into a polished, immersive, highly functional physics learning and simulation platform.
+
+This is an overhaul of the EXISTING APPLICATION, not a request to create a separate website or a static mockup.
+
+---
+
+# 1. THE MOST IMPORTANT RULES
+
+Before making changes, inspect the entire existing codebase.
+
+Understand:
+
+- The existing application architecture.
+- All existing pages and navigation.
+- The current components and design system.
+- The physics engines and calculations.
+- The AI integration and problem interpretation system.
+- The existing diagrams, visualisations and simulation components.
+- The state management and data flow.
+- All existing working features.
+- The original design sketch and existing visual assets.
+
+Then redesign and improve the application while preserving its identity and functionality.
+
+### Non-negotiable requirements
+
+1. DO NOT delete existing functionality simply to make the redesign easier.
+2. DO NOT replace working physics engines with fake calculations or hardcoded outputs.
+3. DO NOT create buttons that look functional but do nothing.
+4. DO NOT turn the application into a static dashboard.
+5. DO NOT remove existing routes, pages, features or working components.
+6. DO NOT replace the existing application architecture without a compelling technical reason.
+7. DO NOT unnecessarily change the physics calculations or their underlying logic.
+8. DO NOT invent features that are presented as working when they are not implemented.
+9. Preserve the original PhysiView AI identity and the original sketch/artwork.
+10. Make the changes directly in the existing project.
+
+**Preserve the original sketch:** Keep the original physics apparatus illustration and its underlying visual concept. It is an important part of the application's identity. Do not delete, replace, distort or unnecessarily recreate it. Improve how it is presented through better framing, lighting, subtle motion, depth and visual integration.
+
+If the original artwork is an existing asset, reuse that exact asset.
+
+---
+
+# 2. THE NEW DESIGN DIRECTION
+
+## Overall vision
+
+PhysiView AI should feel like a professional scientific workstation built specifically for learning physics.
+
+The experience should combine:
+
+- The sophistication of premium engineering software.
+- The visual clarity of modern scientific applications.
+- The responsiveness of a high-quality SaaS dashboard.
+- The immersive atmosphere of a futuristic physics laboratory.
+- The simplicity required for students to understand difficult concepts.
+
+The application should feel carefully designed, not excessively decorated.
+
+### Design personality
+
+- Technical.
+- Precise.
+- Minimalist.
+- Modern.
+- Intelligent.
+- Immersive.
+- Professional.
+- Slightly futuristic.
+
+Avoid making it look like a generic AI dashboard, gaming interface or template-generated website.
+
+## Colour palette
+
+Maintain the existing dark scientific identity, but refine it.
+
+Suggested palette:
+
+- Main background: `#080D16`
+- Secondary background: `#0C1422`
+- Elevated panels: `#111C2D`
+- Card background: `#101A2A`
+- Primary cyan: `#00D9F5`
+- Secondary cyan: `#00A8C8`
+- Electric blue: `#548CFF`
+- Purple accent: `#9B7CFF`
+- Success: `#00D6A0`
+- Warning: `#FFB84D`
+- Error: `#FF647C`
+- Primary text: `#F3F7FC`
+- Secondary text: `#A4B2C5`
+- Muted text: `#718198`
+
+Use colours consistently. Cyan should communicate interaction and important scientific information, not be applied to everything.
+
+Use gradients sparingly and purposefully.
+
+## Typography
+
+Use a modern, highly readable type system.
+
+Suggested fonts:
+
+- Inter for general interface text.
+- Space Grotesk for headings.
+- JetBrains Mono for equations, numerical values and scientific data.
+
+Use clear hierarchy, consistent font weights and appropriate spacing.
+
+Scientific equations should have their own visual treatment and must remain easy to read.
+
+---
+
+# 3. CREATE A COMPLETE DESIGN SYSTEM
+
+Build a consistent reusable design system before redesigning individual pages.
+
+Define:
+
+- Global colours.
+- Typography scale.
+- Spacing system.
+- Border radii.
+- Shadows.
+- Panel elevations.
+- Button styles.
+- Input styles.
+- Dropdown styles.
+- Tooltips.
+- Navigation states.
+- Card layouts.
+- Modal styles.
+- Notification styles.
+- Loading states.
+- Empty states.
+- Error states.
+- Responsive breakpoints.
+
+Every page must feel like part of the same product.
+
+Use reusable components rather than independently styling every page.
+
+### Component quality
+
+Every component should have:
+
+- Consistent spacing.
+- Clear visual hierarchy.
+- Smooth hover states.
+- Visible focus states.
+- Appropriate active states.
+- Loading feedback.
+- Error feedback where relevant.
+- Responsive behaviour.
+
+Avoid excessive rounded rectangles. Use a controlled mixture of subtle borders, structured panels and restrained corner radii.
+
+---
+
+# 4. GLOBAL NAVIGATION OVERHAUL
+
+Redesign the navigation without removing existing destinations.
+
+The existing navigation includes:
+
+- Home
+- Study
+- Quiz
+- Progress
+- Settings
+- Workspace
+
+Improve its visual appearance and usability.
+
+### Navigation requirements
+
+- Create a refined navigation bar.
+- Add subtle background transparency and backdrop blur where appropriate.
+- Use clean, consistent icons.
+- Make the active page immediately recognisable.
+- Add smooth transitions between active navigation states.
+- Provide clear hover feedback.
+- Make the navigation responsive.
+- Ensure navigation works on smaller screens.
+- Avoid excessive animation when switching pages.
+
+The PhysiView AI logo should remain recognisable.
+
+Create a subtle animated active indicator, such as a cyan underline or glowing accent.
+
+Do not use animation that interferes with clicking or navigation.
+
+---
+
+# 5. HOME PAGE — COMPLETE REDESIGN
+
+The existing home page is visually promising, but it should feel considerably more premium and intentional.
+
+## Hero section
+
+Redesign the hero area around the original physics apparatus illustration.
+
+Keep the original artwork and its scientific meaning.
+
+Improve the presentation through:
+
+- Better composition.
+- More balanced spacing.
+- Improved typography.
+- Subtle lighting.
+- Controlled depth.
+- A refined background.
+- Small animated scientific details.
+- Better responsive positioning.
+
+The hero should immediately communicate what PhysiView AI does.
+
+Suggested headline:
+
+"See Physics in Motion."
+
+Suggested supporting text:
+
+"Turn complex physics problems into interactive models, live equations and guided understanding."
+
+The primary call to action should be:
+
+"Open Workspace"
+
+Secondary actions:
+
+- Explore Study
+- Try a Quiz
+
+Do not overcrowd the hero.
+
+### Hero visual effects
+
+Add subtle effects around the existing illustration:
+
+- Animated vector trails.
+- Slowly moving particles.
+- Gentle cyan illumination.
+- Subtle grid movement.
+- Small equation fragments.
+- Faint scientific measurement markings.
+- A controlled glow around important physics elements.
+
+These effects should support the physics theme.
+
+Do not cover the original illustration with effects.
+
+Do not introduce distracting random movement.
+
+## Dashboard statistics
+
+Improve the existing statistics:
+
+- Attempted.
+- Solved.
+- Topics mastered.
+
+Present them as refined metric components.
+
+Add subtle animated number transitions when values change.
+
+Numbers must come from actual application data. Do not hardcode impressive-looking statistics.
+
+## Interactive model cards
+
+Redesign the physics preset cards.
+
+Existing examples include:
+
+- Inclined Plane.
+- Projectile Motion.
+- Newton's Second Law.
+- Constant Acceleration.
+- Horizontal Friction.
+- Work and Energy.
+- Momentum and Collisions.
+- Circular Motion.
+
+Each card should communicate:
+
+1. Physics topic.
+2. Model name.
+3. Important initial parameters.
+4. A small scientific preview.
+5. One important calculated result.
+6. A clear interaction affordance.
+
+### Card interactions
+
+Implement:
+
+- Subtle elevation on hover.
+- Smooth border illumination.
+- Small icon movement.
+- Animated arrow indicators.
+- Optional miniature animated diagrams.
+- Clear pressed states.
+- A smooth transition when opening a model.
+
+Clicking a card must open the corresponding working simulation.
+
+Do not make the entire card animate excessively.
+
+---
+
+# 6. WORKSPACE — THE MOST IMPORTANT PART OF THE PRODUCT
+
+The workspace is the core of PhysiView AI.
+
+It must feel like a professional physics modelling environment rather than an ordinary form.
+
+Redesign it carefully while preserving its current functionality.
+
+## Workspace layout
+
+Create a clear, structured working environment containing:
+
+### A. Problem input panel
+
+Provide an elegant input area where students can:
+
+- Enter a physics problem.
+- Paste a question.
+- Edit the problem.
+- Select a physics topic where supported.
+- Load a preset problem.
+- Submit the problem for interpretation.
+
+Improve the text editor with:
+
+- Clear placeholder text.
+- Helpful input guidance.
+- Character or word information if useful.
+- Proper focus states.
+- Clear loading feedback.
+- Error messages.
+- Submission feedback.
+
+Make the input area comfortable for longer physics questions.
+
+### B. Physics model visualisation
+
+This should be the visual centre of the workspace.
+
+Display the generated physics model in a large, clear and interactive environment.
+
+Depending on the problem, support:
+
+- Free-body diagrams.
+- Force vectors.
+- Motion paths.
+- Inclined planes.
+- Projectile trajectories.
+- Velocity vectors.
+- Acceleration vectors.
+- Normal force.
+- Weight.
+- Friction.
+- Tension.
+- Displacement.
+- Other relevant physics quantities.
+
+The diagrams must be mathematically consistent with the underlying physics model.
+
+### C. Live variable controls
+
+Provide a refined control panel for variables.
+
+Examples:
+
+- Mass.
+- Angle.
+- Initial velocity.
+- Acceleration.
+- Coefficient of friction.
+- Time.
+- Applied force.
+- Radius.
+
+Use appropriate sliders, numerical inputs and units.
+
+When a variable changes:
+
+- Update the underlying model.
+- Recalculate dependent values.
+- Update the diagram.
+- Update relevant equations.
+- Update graphs.
+- Maintain consistency across the workspace.
+
+Avoid disconnected controls that only change their displayed number.
+
+### D. Equation panel
+
+Create a professional scientific equation viewer.
+
+It should display:
+
+- Relevant equations.
+- Substituted values.
+- Intermediate calculations.
+- Final answers.
+- Units.
+- Clear mathematical notation.
+
+Use a proper mathematical rendering solution such as KaTeX or the existing equation renderer.
+
+Provide a clear visual distinction between:
+
+- General equation.
+- Substitution.
+- Calculation.
+- Final result.
+
+Highlight important values without making every equation glow.
+
+### E. Graph panel
+
+Improve graph visualisations.
+
+Depending on the selected problem, show relevant graphs such as:
+
+- Displacement versus time.
+- Velocity versus time.
+- Acceleration versus time.
+- Force versus time.
+- Projectile trajectories.
+
+Graphs must use actual calculated values.
+
+Include:
+
+- Axis labels.
+- Units.
+- Grid lines.
+- Legends when needed.
+- Hover information.
+- Appropriate scaling.
+- Clear data points.
+- Responsive resizing.
+
+### F. Explanation panel
+
+Provide a readable explanation of the physics.
+
+Organise it into logical stages:
+
+1. Understand the problem.
+2. Identify the known quantities.
+3. Identify the unknown quantities.
+4. Select the relevant physics principles.
+5. Construct the mathematical model.
+6. Solve the problem.
+7. Interpret the result.
+
+Keep explanations concise and educational.
+
+---
+
+# 7. ADVANCED PHYSICS INTERACTIONS
+
+This section is extremely important.
+
+PhysiView AI should not simply display physics diagrams. Students should be able to interact with them.
+
+Implement the following where compatible with the existing physics engine.
+
+## Interactive vectors
+
+- Allow students to drag vector handles.
+- Display vector direction.
+- Display magnitude.
+- Show vector components where appropriate.
+- Update related calculations when the model permits it.
+- Provide visual feedback while dragging.
+- Make vectors distinguishable through colour and labels.
+
+## Interactive simulations
+
+Where supported, allow students to:
+
+- Start a simulation.
+- Pause it.
+- Reset it.
+- Change simulation speed.
+- Adjust variables.
+- Observe the resulting movement.
+- Inspect relevant values during simulation.
+
+Add a clean simulation control bar.
+
+## Timeline and playback
+
+For time-dependent models, implement:
+
+- Play.
+- Pause.
+- Reset.
+- Timeline scrubbing.
+- Current time display.
+- Simulation speed selection.
+
+Ensure that simulation playback is mathematically consistent.
+
+## Scientific visual feedback
+
+When a student changes a parameter, visually communicate the change.
+
+Examples:
+
+- Increasing mass changes the relevant model quantities.
+- Changing an incline angle updates the geometry and force components.
+- Changing initial velocity modifies the projectile trajectory.
+- Changing friction affects the resulting motion where applicable.
+
+These are examples of expected behaviour, not permission to introduce incorrect physics.
+
+---
+
+# 8. MOTION DESIGN, VFX AND VISUAL EFFECTS
+
+This is a major part of the overhaul.
+
+I want the application to feel alive.
+
+However, the effects must be refined, intentional and professionally implemented.
+
+Avoid cheap-looking animations, excessive glowing effects and random particles everywhere.
+
+## Global visual effects
+
+Implement a restrained combination of:
+
+### 1. Ambient particle system
+
+Create a subtle scientific particle background.
+
+Particles may:
+
+- Move slowly.
+- Fade in and out.
+- React subtly to pointer movement.
+- Connect occasionally through faint lines.
+
+Keep particle density low.
+
+The effect must not interfere with text or interactive elements.
+
+### 2. Scientific grid
+
+Create a faint technical grid in selected areas.
+
+Possible effects:
+
+- Slow grid movement.
+- Subtle perspective.
+- Gentle cyan highlights.
+- Occasional scanning effects.
+
+Do not apply the grid to every panel.
+
+### 3. Glow and illumination
+
+Use controlled glow effects for:
+
+- Active controls.
+- Important scientific vectors.
+- Selected diagrams.
+- Primary actions.
+- Important numerical results.
+
+Avoid constant bright glowing borders.
+
+### 4. Page transitions
+
+Implement smooth transitions when moving between major sections.
+
+Possible techniques:
+
+- Short fade transitions.
+- Small directional movement.
+- Gentle scaling.
+- Shared visual transitions where practical.
+
+Transitions must be quick and should never make navigation feel slow.
+
+### 5. Loading animations
+
+Create distinctive loading states for different operations.
+
+Examples:
+
+- Physics calculation: a small scientific processing animation.
+- AI interpretation: a scanning or progressive analysis indicator.
+- Diagram generation: an animated vector construction.
+- Graph generation: a progressive plotting animation.
+
+Loading indicators must correspond to actual work.
+
+Do not fake progress percentages.
+
+### 6. Micro-interactions
+
+Add refined interactions throughout the product:
+
+- Buttons respond to hover and press.
+- Cards lift slightly.
+- Sliders respond smoothly.
+- Inputs receive a subtle focus highlight.
+- Toggles animate between states.
+- Tooltips appear naturally.
+- Notifications enter and leave smoothly.
+- Successful actions provide clear feedback.
+
+Use consistent animation timing.
+
+---
+
+# 9. SFX AND AUDIO DESIGN
+
+Introduce a subtle sound design system.
+
+The audio must enhance the experience without becoming annoying.
+
+## Sound effects
+
+Create or integrate subtle original interface sound effects for:
+
+- Button clicks.
+- Successful calculations.
+- Simulation start.
+- Simulation pause.
+- Simulation reset.
+- Correct quiz answers.
+- Incorrect quiz answers.
+- Important notifications.
+- Workspace completion.
+
+Use short, soft, professional sounds.
+
+The sound design should feel technological and scientific rather than arcade-like.
+
+## Audio settings
+
+Add an audio control in Settings.
+
+Allow users to:
+
+- Enable or disable sound effects.
+- Adjust volume.
+- Preview available sounds.
+- Restore default audio settings.
+
+Important requirements:
+
+- Audio must be OFF by default until the user enables it.
+- Never autoplay audio on page load.
+- Do not play sounds repeatedly during normal background animation.
+- Respect browser audio restrictions.
+- Avoid using copyrighted sound effects without permission.
+- Keep sounds short and unobtrusive.
+
+If suitable audio assets do not exist, create original sound effects or use a lightweight generated sound approach. Do not introduce unnecessary dependencies.
+
+---
+
+# 10. PAGE-BY-PAGE REDESIGN
+
+Do not only redesign the home page.
+
+Inspect and improve every existing section.
+
+## HOME
+
+- Premium hero section.
+- Original illustration preserved.
+- Improved statistics.
+- Refined interactive model cards.
+- Better visual hierarchy.
+- Responsive layout.
+
+## STUDY
+
+Create a structured learning experience.
+
+Improve:
+
+- Topic navigation.
+- Lesson cards.
+- Progress indicators.
+- Learning objectives.
+- Examples.
+- Explanations.
+- Related simulations.
+
+Make it easy for students to move from theory to practical physics models.
+
+## QUIZ
+
+Create an engaging assessment interface.
+
+Improve:
+
+- Question layout.
+- Answer selection.
+- Progress indicators.
+- Feedback.
+- Explanation after submission.
+- Correct and incorrect answer states.
+- Results summary.
+
+Do not reveal the correct answer before the student submits unless the existing quiz mode explicitly allows it.
+
+## PROGRESS
+
+Make progress meaningful and informative.
+
+Display real available data, such as:
+
+- Questions attempted.
+- Questions solved.
+- Accuracy.
+- Topics studied.
+- Topic mastery.
+- Recent activity.
+- Areas requiring improvement.
+
+Use clear charts and useful comparisons.
+
+Do not invent historical progress data.
+
+If a dataset is unavailable, show a useful empty state instead of fabricated analytics.
+
+## SETTINGS
+
+Create a polished settings experience.
+
+Include existing settings and, where implemented:
+
+- Theme preferences.
+- Sound effects.
+- Sound volume.
+- Animation intensity.
+- Reduced motion.
+- Accessibility options.
+- Account or profile preferences.
+- Data preferences.
+
+Persist settings using the application's existing storage approach.
+
+Do not claim settings are saved if persistence has not been implemented.
+
+## WORKSPACE
+
+Treat this as the primary product experience.
+
+Apply the complete workspace redesign described above.
+
+---
+
+# 11. THE SMALL DETAILS THAT MAKE THE APP FEEL PREMIUM
+
+Pay close attention to details that distinguish a professional application from a basic project.
+
+Implement where appropriate:
+
+- Custom scrollbars.
+- Refined tooltips.
+- Keyboard shortcuts.
+- Clear focus indicators.
+- Contextual help.
+- Empty-state illustrations.
+- Skeleton loading.
+- Toast notifications.
+- Confirmation dialogs for destructive actions.
+- Copy equation button.
+- Copy result button.
+- Export or share functionality where supported.
+- Consistent iconography.
+- Proper error messages.
+- Clear validation.
+- Smooth modal interactions.
+- Sensible transitions between panels.
+
+Avoid adding features purely for decoration.
+
+Every interaction should have a purpose.
+
+---
+
+# 12. RESPONSIVE DESIGN
+
+The application must work properly on:
+
+- Large desktop screens.
+- Standard laptops.
+- Tablets.
+- Mobile phones.
+
+Do not simply shrink the desktop interface.
+
+Adapt the layout intelligently.
+
+For smaller screens:
+
+- Collapse navigation appropriately.
+- Stack workspace panels.
+- Keep important controls accessible.
+- Make diagrams readable.
+- Allow horizontal scrolling only when genuinely necessary.
+- Ensure cards fit the available width.
+- Avoid clipped text and overlapping elements.
+
+Test the actual responsive layouts.
+
+---
+
+# 13. PERFORMANCE AND TECHNICAL QUALITY
+
+Visual quality must not come at the expense of performance.
+
+Requirements:
+
+- Use efficient React rendering.
+- Avoid unnecessary re-renders.
+- Optimise animation loops.
+- Avoid excessive DOM elements.
+- Clean up animation frames and event listeners.
+- Lazy-load suitable non-critical content.
+- Optimise images and assets.
+- Avoid unnecessary heavy libraries.
+- Avoid excessive CSS filters and blur effects.
+- Use GPU-friendly transforms where appropriate.
+- Ensure graphs and simulations remain responsive.
+
+For particles and background effects, use an efficient implementation appropriate to the existing architecture.
+
+If Canvas is appropriate, use it for background effects rather than creating hundreds of unnecessary DOM elements.
+
+Do not introduce Three.js or another heavy 3D engine unless the existing product genuinely requires it.
+
+---
+
+# 14. ACCESSIBILITY AND USER CONTROL
+
+The application must remain comfortable to use.
+
+Implement:
+
+- Reduced-motion support.
+- Keyboard navigation.
+- Visible focus indicators.
+- Appropriate colour contrast.
+- Descriptive labels.
+- Accessible interactive controls.
+- Clear error messages.
+- Sound controls.
+- Animation intensity controls where appropriate.
+
+Respect the operating system's `prefers-reduced-motion` setting.
+
+Provide a way to disable decorative effects.
+
+The physics information itself must never depend exclusively on colour or animation.
+
+---
+
+# 15. IMPLEMENTATION STRATEGY
+
+Work through the existing project systematically.
+
+### Phase 1 — Audit
+
+Inspect the complete codebase.
+
+Identify:
+
+- Existing routes.
+- Existing components.
+- Existing functionality.
+- Existing physics engines.
+- Existing AI integrations.
+- Existing assets.
+- Existing styling.
+- Technical limitations.
+
+Create an internal implementation plan.
+
+### Phase 2 — Design system
+
+Establish the new design tokens and reusable components.
+
+### Phase 3 — Global interface
+
+Redesign:
+
+- Navigation.
+- Layout.
+- Typography.
+- Background.
+- Buttons.
+- Cards.
+- Inputs.
+- Notifications.
+- Shared components.
+
+### Phase 4 — Home page
+
+Redesign the home page while preserving the original sketch and its visual identity.
+
+### Phase 5 — Workspace
+
+Implement the complete workspace visual overhaul while preserving all physics functionality.
+
+### Phase 6 — Remaining pages
+
+Redesign Study, Quiz, Progress and Settings.
+
+### Phase 7 — Motion and effects
+
+Implement:
+
+- Micro-interactions.
+- Page transitions.
+- Scientific visual effects.
+- Loading animations.
+- Sound effects.
+- Interactive feedback.
+
+### Phase 8 — Responsive design
+
+Test and refine all screen sizes.
+
+### Phase 9 — Testing
+
+Check the complete application.
+
+---
+
+# 16. TESTING CHECKLIST
+
+Before considering the overhaul complete, verify:
+
+## Functionality
+
+- [ ] All existing navigation links work.
+- [ ] All existing pages load.
+- [ ] Physics presets open correctly.
+- [ ] Existing physics calculations still work.
+- [ ] Variable controls update their models correctly.
+- [ ] Equations display correctly.
+- [ ] Graphs display correct data.
+- [ ] AI problem interpretation still works.
+- [ ] Existing learning features still work.
+- [ ] Quiz interactions work.
+- [ ] Progress uses real data.
+- [ ] Settings work.
+- [ ] No buttons are decorative placeholders.
+
+## Design
+
+- [ ] The entire application follows one design system.
+- [ ] The original sketch is preserved.
+- [ ] The home page looks polished.
+- [ ] The workspace is easy to use.
+- [ ] Cards and panels are consistent.
+- [ ] Typography is readable.
+- [ ] Animations are smooth.
+- [ ] Effects are subtle and purposeful.
+- [ ] No elements overlap.
+- [ ] No content is clipped.
+
+## Audio and effects
+
+- [ ] Sound effects work after user activation.
+- [ ] Audio is disabled by default.
+- [ ] Volume settings work.
+- [ ] Animations can be reduced.
+- [ ] Background effects do not affect usability.
+
+## Performance
+
+- [ ] No major console errors.
+- [ ] No broken imports.
+- [ ] No missing assets.
+- [ ] No unnecessary animation loops.
+- [ ] No obvious performance bottlenecks.
+- [ ] Responsive layouts work.
+
+---
+
+# 17. FINAL CREATIVE DIRECTION
+
+I want the final result to feel like a real product that could be presented at a serious technology exhibition, engineering competition or university demonstration.
+
+The interface should make someone think:
+
+"This is a proper physics simulation platform."
+
+Not:
+
+"This is a student dashboard with a dark theme."
+
+The original PhysiView AI identity must remain recognisable, especially the original physics apparatus illustration.
+
+The design should be impressive through precision, interaction quality, visual hierarchy and thoughtful motion — not through excessive neon, random animations or unnecessary complexity.
+
+Prioritise these five things:
+
+1. **Usability:** The application must be genuinely easy to understand and operate.
+2. **Functionality:** Existing physics and AI features must continue to work.
+3. **Visual quality:** Every page should look professionally designed.
+4. **Interactivity:** The application should respond naturally to user actions.
+5. **Performance:** Everything should remain smooth and responsive.
+
+## FINAL EXECUTION INSTRUCTION
+
+Do not stop after producing a design plan, mockup, screenshot or list of suggestions.
+
+Actually inspect, modify and implement the existing codebase.
+
+Work through the application systematically, test your changes and resolve errors.
+
+If a feature cannot be implemented safely without changing existing core functionality, preserve the working implementation and improve its presentation instead.
+
+Do not pretend that an incomplete feature works.
+
+At the end, provide a concise implementation report explaining:
+
+- Which pages were redesigned.
+- Which components were changed.
+- Which animations and visual effects were added.
+- Which sound effects were added.
+- Which existing features were preserved.
+- Which functionality was improved.
+- Which tests were completed.
+- Any remaining limitations.
+
+**The final deliverable must be the fully updated, working PhysiView AI application — not just a visual concept.**

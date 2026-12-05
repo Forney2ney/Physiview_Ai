@@ -1,0 +1,6 @@
+{
+  "name": "PhysiView AI",
+  "description": "AI-powered interactive Physics modelling, force diagram visualization, and Socratic problem-solving workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
